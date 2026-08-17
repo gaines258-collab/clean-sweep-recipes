@@ -1,0 +1,79 @@
+{
+  "_comment": "Live recipe feed. Add entries here, commit, and every installed copy of the app picks them up on next launch — no rebuild, no store resubmission. Every ingredient id must exist in the app catalog and clear the clean threshold, or the whole recipe is rejected on the device. Slots: b = breakfast, l = lunch, d = dinner. Quantities are grams per single serving.",
+  "version": 1,
+  "updated": "2026-08-16",
+  "recipes": [
+    {
+      "id": "f1",
+      "s": "b",
+      "n": "Smoked Paprika Eggs on Pita",
+      "t": 12,
+      "ing": [["eggs", 120], ["spinach", 50], ["pita", 60], ["oliveoil", 8], ["paprika", 2], ["seasalt", 1]],
+      "steps": [
+        "Warm the pita in a dry pan until it puffs.",
+        "Soft-scramble the eggs in olive oil, folding the spinach through at the end.",
+        "Paprika and salt over the top."
+      ]
+    },
+    {
+      "id": "f2",
+      "s": "b",
+      "n": "Kefir & Toasted Pecan Bowl",
+      "t": 6,
+      "ing": [["kefir", 220], ["blueberry", 70], ["pecans", 20], ["flaxseed", 10], ["cinnamon", 1]],
+      "steps": [
+        "Toast the pecans dry for two minutes — it is the whole difference.",
+        "Pour the kefir, add blueberries.",
+        "Pecans, flax and cinnamon over."
+      ]
+    },
+    {
+      "id": "f3",
+      "s": "l",
+      "n": "Ahi Tuna & Farro Salad",
+      "t": 30,
+      "ing": [["tunasteak", 140], ["farro", 55], ["cucumber", 60], ["scallion", 15], ["oliveoil", 12], ["lemon", 10]],
+      "steps": [
+        "Simmer the farro 25 minutes, then cool it under cold water.",
+        "Sear the tuna 45 seconds a side and keep the middle red.",
+        "Toss farro with cucumber, scallion, oil and lemon; slice the tuna over."
+      ]
+    },
+    {
+      "id": "f4",
+      "s": "l",
+      "n": "Chicken, Barley & Kale Bowl",
+      "t": 35,
+      "ing": [["chickenbreast", 150], ["barley", 55], ["kale", 70], ["oliveoil", 12], ["lemon", 10], ["garlic", 5]],
+      "steps": [
+        "Simmer barley 30 minutes until it still has bite.",
+        "Massage the kale with oil and lemon while the barley is warm.",
+        "Sear and slice the chicken; fold everything together with the garlic."
+      ]
+    },
+    {
+      "id": "f5",
+      "s": "d",
+      "n": "Spiced Lamb Chops & Roasted Carrots",
+      "t": 30,
+      "ing": [["lambchops", 175], ["carrot", 140], ["oliveoil", 12], ["cumin", 2], ["paprika", 2], ["garlic", 6], ["seasalt", 1]],
+      "steps": [
+        "Toss carrots in oil and spice; roast at 425°F for 20 minutes.",
+        "Sear the chops three minutes a side for medium-rare.",
+        "Rest the lamb five minutes before it meets the plate."
+      ]
+    },
+    {
+      "id": "f6",
+      "s": "d",
+      "n": "Garlic Butter Scallops over Butternut",
+      "t": 25,
+      "ing": [["scallops", 165], ["butternut", 180], ["butter", 14], ["garlic", 8], ["lemon", 10], ["seasalt", 1]],
+      "steps": [
+        "Roast cubed butternut until the edges caramelise, then mash it loosely.",
+        "Scallops bone dry into a screaming pan; ninety seconds a side, do not move them.",
+        "Bloom the garlic in butter, add lemon, spoon it over everything."
+      ]
+    }
+  ]
+}
